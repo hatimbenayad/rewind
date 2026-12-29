@@ -8,6 +8,7 @@ use std::path::{Component, Path, PathBuf};
 pub const MAX_FILE_SIZE: u64 = 50 * 1024 * 1024;
 
 /// Default file mode used on non-Unix platforms (regular file, rw-r--r--).
+#[cfg(not(unix))]
 pub const DEFAULT_FILE_MODE: u32 = 0o100644;
 
 /// Metadata about the active Git repository state (if any).
