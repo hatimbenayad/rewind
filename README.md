@@ -1,5 +1,9 @@
 # rewind
 
+[![CI](https://github.com/hatimbenayad/rewind/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hatimbenayad/rewind/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/hatimbenayad/=2563eb)](https://github.com/hatimbenayad/rewind/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **Time-travel flight recorder for coding agents** — silently snapshot uncommitted edits and scrub back to any working state in one keystroke.
 
 > Pure Rust · 100% local · Zero git pollution · Cross-platform (Windows, Linux, macOS)
@@ -21,6 +25,27 @@ Autonomous coding agents (**Claude Code**, **Codex**, **OpenCode**, **Cursor**) 
 ---
 
 ## Installation
+
+### Install Prebuilt Binary (No Rust Toolchain Needed)
+
+**macOS (Apple Silicon):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/rewind/releases/latest/download/rewind-v0.1.0-aarch64-apple-darwin.tar.gz | tar -xz
+sudo mv rewind /usr/local/bin/rewind
+```
+
+**Linux (x86_64):**
+```sh
+curl -fsSL https://github.com/hatimbenayad/rewind/releases/latest/download/rewind-v0.1.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+sudo mv rewind /usr/local/bin/rewind
+```
+
+**Windows (PowerShell x64):**
+```powershell
+irm https://github.com/hatimbenayad/rewind/releases/latest/download/rewind-v0.1.0-x86_64-pc-windows-msvc.zip -OutFile rewind.zip
+Expand-Archive rewind.zip -DestinationPath "$env:LOCALAPPDATA\rewind" -Force
+```
+
 
 ### From Source (Cargo)
 ```bash
