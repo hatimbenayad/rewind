@@ -1,0 +1,36 @@
+[package]
+name = "rewind"
+version = "0.1.0"
+edition = "2021"
+description = "Time-travel flight recorder for coding agents — silently snapshot uncommitted edits and scrub back to any working state in one keystroke."
+license = "MIT"
+repository = "https://github.com/hatimbenayad/rewind"
+readme = "README.md"
+keywords = ["cli", "tui", "git", "snapshot", "coding-agent"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.28"
+ctrlc = "3"
+flate2 = "1"
+fs2 = "0.4"
+hex = "0.4"
+ignore = "0.4"
+notify = "6"
+ratatui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+similar = "2"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
