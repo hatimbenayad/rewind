@@ -1,10 +1,12 @@
 # rewind
 
 [![CI](https://github.com/hatimbenayad/rewind/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hatimbenayad/rewind/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/hatimbenayad/=2563eb)](https://github.com/hatimbenayad/rewind/releases/latest)
+[![Release](https://img.shields.io/github/v/release/hatimbenayad/rewind?color=2563eb)](https://github.com/hatimbenayad/rewind/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Time-travel flight recorder for coding agents** — silently snapshot uncommitted edits and scrub back to any working state in one keystroke.
+
+![rewind snapshot timeline and live diff scrubber TUI](docs/demo.png)
 
 > Pure Rust · 100% local · Zero git pollution · Cross-platform (Windows, Linux, macOS)
 

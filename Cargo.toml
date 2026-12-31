@@ -1,13 +1,18 @@
 [package]
-name = "rewind"
+name = "agent-rewind"
 version = "0.1.0"
 edition = "2021"
 description = "Time-travel flight recorder for coding agents — silently snapshot uncommitted edits and scrub back to any working state in one keystroke."
 license = "MIT"
+homepage = "https://github.com/hatimbenayad/rewind"
 repository = "https://github.com/hatimbenayad/rewind"
 readme = "README.md"
 keywords = ["cli", "tui", "git", "snapshot", "coding-agent"]
 categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "rewind"
+path = "src/main.rs"
 
 [dependencies]
 anyhow = "1"
